@@ -1,0 +1,4 @@
+com\example\demo\DemoApplication.class
+com\example\demo\application\RestApiApplication.class
+com\example\demo\service\ClimaService.class
+com\example\demo\controller\Controller.class
